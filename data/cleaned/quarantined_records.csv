@@ -1,0 +1,2 @@
+source_table,record_id,user_id,reason,raw_payload
+events,E00011,U9999,Unmatched user_id (foreign key orphan; user_id not present in users table),"{'event_id': 'E00011', 'user_id': 'U9999', 'event_name': 'app_open', 'event_timestamp': '2027-01-10 14:45:00', 'platform': 'Android', 'session_id': 'S0091'}"
